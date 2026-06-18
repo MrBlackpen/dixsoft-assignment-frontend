@@ -1,0 +1,10 @@
+#Build commands
+
+cd frontend
+npm install
+npm run build
+
+# Run application
+
+cd frontend
+npm run dev

@@ -1,0 +1,116 @@
+/* Modern sidebar styles */
+.sidebar {
+  width: 240px;
+  min-width: 240px;
+  padding: 24px 20px;
+  background: linear-gradient(180deg, #0f172a 0%, #14243f 100%);
+  color: #f8fafc;
+  height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.sidebar-title {
+  margin: 0;
+  font-size: 20px;
+  letter-spacing: 0.03em;
+  color: #e2e8f0;
+  font-weight: 700;
+}
+
+.sidebar-profile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+}
+
+.profile-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #2563eb;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.profile-name {
+  margin: 0;
+  font-size: 16px;
+  color: #f8fafc;
+  font-weight: 700;
+}
+
+.profile-role {
+  margin: 0;
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.sidebar-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar-list li {
+  margin: 0;
+}
+
+.sidebar-list a {
+  display: block;
+  padding: 12px 16px;
+  color: #e2e8f0;
+  text-decoration: none;
+  border-radius: 14px;
+  transition: transform 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px rgba(226, 232, 240, 0.08);
+}
+
+.sidebar-list a:hover,
+.sidebar-list a:focus {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  transform: translateX(2px);
+}
+
+.sidebar-list a.active {
+  background: rgba(59, 130, 246, 0.2);
+  color: #fff;
+  box-shadow: inset 0 0 0 1px rgba(59, 130, 246, 0.35);
+}
+
+.sidebar-divider {
+  height: 1px;
+  background: rgba(226, 232, 240, 0.12);
+  margin: 0 -20px;
+}
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.content {
+  padding: 28px 32px;
+  flex: 1;
+  background: #f8fafc;
+}
